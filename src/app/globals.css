@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --paper: #f5f7f2; --ink: #18201d; }
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); }
+.article-copy p { margin: 1.25rem 0; line-height: 1.85; color: #405049; }
+.article-copy h2, .article-copy h3 { margin: 2.25rem 0 0.75rem; color: var(--ink); font-family: var(--font-space-grotesk); }
+.article-copy h2 { font-size: 1.5rem; }
+.article-copy h3 { font-size: 1.2rem; }
+.article-copy a { color: #1e6d58; text-decoration: underline; text-underline-offset: 3px; }
+.article-copy ul, .article-copy ol { margin: 1rem 0; padding-left: 1.5rem; color: #405049; }
+.article-copy li { margin: .5rem 0; }
+.article-copy blockquote { border-left: 3px solid #b7d848; margin: 1.5rem 0; padding-left: 1rem; color: #53645b; font-style: italic; }
+::selection { background: #d6ed72; }
